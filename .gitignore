@@ -1,0 +1,7 @@
+dist/
+build/
+*.exe
+*.spec
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
